@@ -51,3 +51,4 @@ Suggested coding/programming environments:
  - Orbital Simulation (COMPLETED)
  - Egg Drop Simulation (COMPLETED)
  - Car Crash Simulation
+ - Rotational Kinematics Simulation
