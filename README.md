@@ -19,6 +19,7 @@ This project is also meant to help others learn physics concepts by experimentin
 - accelerationcutoff.py - Object with acceleration cutoff
 - angrybirdsgame.py - Fun projectile motion video game
 - bouncyball.py — Thrown bouncy ball with drag and gravity
+- carcrash.py — Car crash with crumple zones, deformation, and deceleration
 - eggdrop.py — Egg drop on two different surfaces
 - fallingobject.py — Falling object with gravity  
 - forcephase.py — Object with different phases of forces  
@@ -27,11 +28,11 @@ This project is also meant to help others learn physics concepts by experimentin
 - horizontalprojectilemotion.py - Projectile motion sim with horizontal launch
 - inclinedplane1.py - Moving object on an incline (using world coords)
 - inclinedplane2.py - Moving object on an incline (using ramp coords)
+- orbitalsimulation.py - Rocket simulation with different variables and satellite deployment
 - projectilemotionball.py - Projectile motion of a thrown bouncy ball
 - rocketsimulation.py — Rocket simulation with different variables  
 - rollercoaster.py — Falling roller coaster with incline  
 - springsim.py — Object launched with compressed spring
-- orbitalsimulation.py - Rocket simulation with different variables and satellite deployment
 - work-powersim1.py - Work and power tracked via an object's 1D motion
 - work-powersim2.py - Work and power tracked via an object's 2D projectile motion
 
@@ -46,9 +47,7 @@ Suggested coding/programming environments:
 - [Google Colab](https://colab.research.google.com)
 
 ## Future Work:
- - 'Angry Birds' Physics Simulation  (COMPLETED)
  - Mario Kart
  - Orbital Simulation (COMPLETED)
- - Egg Drop Simulation (COMPLETED)
- - Car Crash Simulation
+ - Car Crash Simulation (COMPLETED)
  - Rotational Kinematics Simulation
